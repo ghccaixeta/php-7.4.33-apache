@@ -2,4 +2,4 @@ services:
   php-apache:
     image: php:7.4.33-apache
     volumes:
-      - ./src:/var/www/html
+      - ${WWW_PROJECTS_DIR}:/var/www/html
