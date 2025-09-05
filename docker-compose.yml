@@ -1,0 +1,6 @@
+services:
+  php-apache:
+    image: php:7.4.33-apache
+    container_name: php-74-apache
+    volumes:
+      - ./src:/var/www/html
